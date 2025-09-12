@@ -27,9 +27,6 @@ public class MainActivity extends AppCompatActivity {
     protected void onStart() {
         super.onStart();
         Log.d("ciclo_vida","OnStart");
-        Log.w();
-        Log.i();
-        Log.wtf();
     }
 
     @Override
